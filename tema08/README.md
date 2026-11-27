@@ -51,4 +51,4 @@ La validación HTML5 ofrece una primera comprobación sencilla, pero el usuario 
 
 ## Uso de IA
 
-He usado ChatGPT para ayudarme a interpretar el enunciado, completar una primera versión del HTML y JavaScript y redactar este README. Después debo revisar el código, probar cada caso en mi navegador, entenderlo y poder explicarlo o modificarlo en la defensa de clase.
+He usado ChatGPT para ayudarme a interpretar el enunciado, completar una primera versión del HTML y JavaScript y redactar este README. También para el ejercicio 6 que no venía en el enunciado del PDF. Después debo revisar el código, probar cada caso en mi navegador, entenderlo y poder explicarlo o modificarlo en la defensa de clase.
