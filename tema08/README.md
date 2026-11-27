@@ -17,7 +17,7 @@ Debe verse el formulario completo con sus dos `fieldset` y tu nombre en la navba
 
 ![Mensaje del navegador sobre un campo](Capturas/b-ej2-navegador.png)
 
-Prueba el formulario antes de añadir `novalidate` (puedes quitarlo temporalmente para esta evidencia) e intenta enviar un campo obligatorio vacío o con un valor que no cumpla el patrón. Después, con F12, quita `required`, deja ese campo vacío y envía: el navegador permite el envío porque su validación de cliente se puede modificar. Un servidor debe volver a validar los datos porque recibe peticiones fuera de esta página y no puede confiar en el HTML o JavaScript del navegador.
+Probamos el formulario antes de añadir `novalidate`  e intentamos enviar un campo obligatorio vacío o con un valor que no cumpla el patrón. Después, con F12, quitamos `required`,se deja ese campo vacío y envía: el navegador permite el envío porque su validación de cliente se puede modificar. Un servidor debe volver a validar los datos porque recibe peticiones fuera de esta página y no puede confiar en el HTML o JavaScript del navegador.
 
 ### c) Ejercicio 3: lo que llega por GET
 
