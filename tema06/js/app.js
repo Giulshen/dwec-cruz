@@ -211,10 +211,10 @@ function mostrarProductos() {
 
 }
 
-function ordenarPorPrecio() {
+function ordenarPorPrecio() {  //return a.nombre.localeCompare(b.nombre);})
   const copia = [...productos];
   copia.sort(function (a, b) {
-    return a.precio - b.precio;   // de más barato a más caro
+    return a.precio -b.precio;   // de más barato a más caro
   });
   pintarProductos(copia);
   document.querySelector("#mensaje3").textContent = "Productos ordenados de más barato a más caro.";
