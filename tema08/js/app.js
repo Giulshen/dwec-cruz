@@ -3,8 +3,11 @@ console.log("app.js cargado");
 
 const form = document.querySelector("#inscripcion");
 
+// Mostrar y quitar los errores junto al campo
+// Cada campo está en un <div class="mb-3"> con su <div class="invalid-feedback">
+
 function mostrarError(campo, mensaje) {
-  campo.classList.add("is-invalid");
+  campo.classList.add("is-invalid");      // borde rojo de Bootstrap
   const aviso = campo.closest(".mb-3").querySelector(".invalid-feedback");
   aviso.textContent = mensaje;
   aviso.classList.add("d-block");
@@ -17,8 +20,10 @@ function quitarError(campo) {
   grupo.forEach((elemento) => elemento.classList.remove("is-invalid"));
   const aviso = campo.closest(".mb-3").querySelector(".invalid-feedback");
   aviso.textContent = "";
-  aviso.classList.remove("d-block");
+  aviso.classList.remove("d-block");        // visible también en los radio
 }
+
+// Ejercicio 4 · El mensaje de cada error
 
 const OBLIGATORIOS = {
   nombre: "Escribe tu nombre y apellidos.",
@@ -71,6 +76,8 @@ form.addEventListener("submit", (e) => {
   e.target.submit();
 });
 
+//Ejercicio 5 · Eventos de los campos
+
 const comentarios = form.querySelector("#comentarios");
 comentarios.addEventListener("input", (e) => {
   document.querySelector("#contador").textContent = e.target.value.length;
@@ -116,7 +123,7 @@ form.addEventListener("reset", () => {
 
 document.querySelector("#verResumen").addEventListener("click", () => {
 
-  const datos = new FormData(form);
+  const datos = new FormData(form);  // Ejercicio 6 · Resumen con FormData
 
   const lista = document.querySelector("#resumen");
 
