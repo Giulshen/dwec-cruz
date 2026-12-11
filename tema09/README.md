@@ -56,4 +56,4 @@
 
 ## Uso de IA
 
-[Si has usado IA: qué herramienta, para qué y qué hiciste después con su respuesta. Si no la has usado, borra este apartado.]
+He usado Claude para que me corija la tarea, ya que yo tenía 500 faltas de ortografía. Tampoco sé  si está bien todo, pero funciona.

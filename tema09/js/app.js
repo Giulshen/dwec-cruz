@@ -80,7 +80,7 @@ teclas.addEventListener("keydown", (e) => {
   codigo.textContent = e.code;
   marcar(mayus, e.shiftKey);
   marcar(ctrl, e.ctrlKey);
-  marcar(alt, e.atlKey);
+  marcar(alt, e.altKey);
   console.log(`Ejercicio 2 · e.key: ${e.key} · e.code: ${e.code}`);
 });
 
@@ -300,7 +300,7 @@ function mostrarPreferencias() {
   const nombre = leerCookie("nombre");
   const tema = leerCookie("tema");
 
-  aplicarTema(tema === null ? "claro : tema");
+  aplicarTema(tema === null ? "claro" : tema);
   document.querySelector(tema === "oscuro" ? "#temaOscuro" : "#temaClaro").checked = true;
 
   nombre6.value = nombre === null ? "" : nombre;
@@ -314,9 +314,9 @@ function mostrarPreferencias() {
   verCookies.textContent = document.cookie === "" ? "(vacío)" : document.cookie;
   console.log(`Ejercicio 6 · document.cookie: ${document.cookie}`);
 
-  formPrefs.addEventListener("sumbit", (e) => {
+  formPrefs.addEventListener("submit", (e) => {
     e.preventDefault();
-    if (nombre.value.trim() === "") {
+    if (nombre6.value.trim() === "") {
       nombre6.classList.add("is-invalid");
       return;
     }
