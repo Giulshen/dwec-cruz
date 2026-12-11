@@ -83,6 +83,7 @@ comentarios.addEventListener("input", (e) => {
   document.querySelector("#contador").textContent = e.target.value.length;
 });
 
+
 const nivel = form.querySelector("#nivel");
 nivel.addEventListener("input", (e) => {
   document.querySelector("#valorNivel").textContent = e.target.value;
