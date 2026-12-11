@@ -12,7 +12,7 @@ En esta carpeta está la práctica del tema 9 sobre eventos en JavaScript. Para 
 
 Al cargar la página aparece mi nombre en la barra superior y las seis tarjetas correspondientes a cada ejercicio. Como todavía no hay ninguna preferencia guardada, el ejercicio 6 muestra los valores por defecto y no se ha aplicado ningún tema.
 
-### b) Ejercicios 1 y 2: formas de enganchar un evento y teclado
+### b) Ejercicios 1 y 2: formas de enganchar un evento y teclado*
 
 <img src="capturas/b-ej1-ej2.png" alt="El registro de los cuatro botones y las teclas pulsadas" width="600">
 
