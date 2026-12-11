@@ -2,17 +2,7 @@
 
 **Autor:** Giulshen Hueso Cruz · Desarrollo Web en Entorno Cliente (DWEC) · 2.º DAW · Curso 2026-27
 
-> **Plantilla de la tarea 9.** Cómo usarla:
->
-> 1. Copia esta carpeta en tu repositorio de DWEC y cámbiale el nombre a `tema09`.
-> 2. `index.html` ya está maquetado: una card por ejercicio. No cambies los `id` ni el `onclick` del primer botón.
-> 3. `js/app.js` trae hechas las funciones que pintan (`anotar1()`, `anotar3()`, `actualizarTotal()`…), `guardarCookie()` y la expresión del DNI como modelo. El resto, con `TODO`.
-> 4. Los eventos, con `addEventListener`. Flechas en los callbacks y, dentro de ellos, `e.target` o `e.currentTarget` en vez de `this`. Nada de `alert()`.
-> 5. Ábrela siempre con Live Server: con doble clic (`file://`) las cookies del ejercicio 6 no se guardan.
-> 6. Sustituye las imágenes de `capturas/` por las tuyas, **con el mismo nombre**.
-> 7. Todo lo que va entre [corchetes] es un hueco: cámbialo por lo tuyo. Al terminar, borra este aviso.
-
-[Una o dos líneas: qué hay en esta carpeta y cómo se ve. Por ejemplo: abrir la carpeta en VS Code, pulsar **Go Live** y probarla con la consola abierta (F12).]
+En esta carpeta está la práctica del tema 9 sobre eventos en JavaScript. Para probarla hay que abrir el proyecto con Visual Studio Code y ejecutarlo con **Live Server** (Go Live). También es recomendable abrir las herramientas del navegador (F12) para comprobar el funcionamiento de los eventos y de las cookies.
 
 ## Capturas
 
@@ -20,40 +10,42 @@
 
 <img src="capturas/a-pagina.png" alt="La página recién cargada con mi nombre en la navbar" width="600">
 
-[Qué se ve nada más cargar: tu nombre, las seis cards y el ejercicio 6 sin preferencias guardadas.]
+Al cargar la página aparece mi nombre en la barra superior y las seis tarjetas correspondientes a cada ejercicio. Como todavía no hay ninguna preferencia guardada, el ejercicio 6 muestra los valores por defecto y no se ha aplicado ningún tema.
 
 ### b) Ejercicios 1 y 2: formas de enganchar un evento y teclado
 
 <img src="capturas/b-ej1-ej2.png" alt="El registro de los cuatro botones y las teclas pulsadas" width="600">
 
-[El registro después de pulsar los cuatro botones (y «Solo una vez» dos veces) y una tecla con Mayús. ¿Por qué con `.onclick` sale una línea y con `addEventListener` dos? ¿Qué diferencia hay entre `e.key` y `e.code`? ¿Qué hace `preventDefault()` en la casilla de las cifras?]
+En el registro se puede ver el resultado de pulsar los cuatro botones y también el botón **"Solo una vez"**, que únicamente funciona en la primera pulsación gracias a la opción `once`. Con `.onclick` solo se puede asignar un manejador al mismo evento, por eso aparece una única línea. En cambio, con `addEventListener()` se pueden añadir varios manejadores y todos se ejecutan. `e.key` devuelve la tecla que realmente se ha pulsado, mientras que `e.code` indica la posición física de esa tecla en el teclado. `preventDefault()` evita que se escriban caracteres que no sean cifras en el campo correspondiente.
 
 ### c) Ejercicios 3 y 4: captura, burbujeo y delegación
 
 <img src="capturas/c-ej3-ej4.png" alt="El orden de los manejadores al pulsar en interior y la lista de ideas" width="600">
 
-[Un clic en «interior» con la captura y «Parar en medio» activados, y la lista con alguna idea nueva tachada. Explica el orden de las líneas, la diferencia entre `target` y `currentTarget`, y por qué las ideas nuevas responden sin haberles puesto ningún manejador.]
+Al pulsar sobre el elemento interior primero se ejecutan los eventos de captura desde el elemento más externo hacia el más interno. Después se ejecuta el evento del elemento pulsado y finalmente comienza la fase de burbujeo hacia los elementos superiores, salvo que se detenga con `stopPropagation()`. `target` hace referencia al elemento donde se produjo el clic, mientras que `currentTarget` es el elemento cuyo manejador se está ejecutando. Las nuevas ideas también responden al hacer clic porque el evento está delegado en el elemento padre y no hace falta añadir un manejador a cada elemento nuevo.
 
 ### d) Ejercicio 5: expresiones regulares
 
 <img src="capturas/d-ej5-regex.png" alt="Los cinco campos comprobados y el texto con los teléfonos ocultos" width="600">
 
-[Los cinco campos, con al menos dos correctos y dos incorrectos, y el texto con los teléfonos ocultos. Por qué falla cada uno de los incorrectos, para qué sirven `^` y `$`, y qué pasa si quitas la `g` al ocultar los teléfonos.]
+En la captura se ven varios campos validados con expresiones regulares, donde algunos son correctos y otros no cumplen el formato esperado. Los incorrectos fallan porque no respetan el patrón definido, ya sea por longitud, caracteres permitidos o formato. Los símbolos `^` y `$` indican el inicio y el final de la cadena para obligar a que todo el texto coincida con la expresión. Si se elimina la bandera `g` al ocultar los teléfonos, únicamente se sustituye la primera coincidencia encontrada y el resto permanecen visibles.
 
 ### e) Ejercicio 6: preferencias en cookies
 
 <img src="capturas/e-ej6-cookies.png" alt="La página en tema oscuro con el saludo leído de las cookies" width="600">
 
-[Después de guardar tu nombre con el tema oscuro y recargar la página. Qué hay en `document.cookie`, qué significa cada atributo de las cookies que guardas y cómo se borran.]
+Después de guardar mi nombre y seleccionar el tema oscuro, al recargar la página las preferencias siguen apareciendo porque se han almacenado en cookies. En `document.cookie` se muestran las cookies guardadas en formato nombre=valor. Además, cada cookie puede tener atributos como `expires` o `max-age`, que indican cuánto tiempo dura, `path`, que limita dónde es válida, y `SameSite`, que ayuda a mejorar la seguridad. Para borrar una cookie basta con crear otra con el mismo nombre indicando una fecha de expiración pasada.
 
 ## Reflexión
 
-[De 5 a 8 líneas: ¿qué tiene que ver el burbujeo con la delegación y qué ganas con ella? ¿Por qué comprobar un formato con una expresión regular en el navegador no basta? ¿Qué guardarías en una cookie y qué no guardarías nunca?]
+Con el burbujeo es posible utilizar la delegación de eventos, ya que un elemento padre puede controlar los clics que se producen en todos sus hijos. Esto hace que el código sea más sencillo y evita tener que crear un manejador para cada elemento, especialmente cuando se añaden nuevos de forma dinámica. Aun así, comprobar un formato con expresiones regulares en el navegador no es suficiente porque cualquier usuario puede modificar el código o enviar datos directamente al servidor. Por eso también es necesario validar la información en el servidor. En una cookie guardaría preferencias como el tema de la página o el nombre del usuario, pero nunca almacenaría contraseñas, datos bancarios o cualquier información sensible.
 
 ## Fuentes
-
-- [Título de la página](https://enlace-a-la-fuente)
+Son las mismas que siemore suele mirar en acada tarea.
+- https://developer.mozilla.org/
+- https://javascript.info/
+- Apuntes en general que tenía de Desarrollo Web en Entorno Cliente.
 
 ## Uso de IA
 
-He usado Claude para que me corija la tarea, ya que yo tenía 500 faltas de ortografía. Tampoco sé  si está bien todo, pero funciona.
+He usado Claude para que me corrigiera la tarea porque suelo cometer bastantes faltas de ortografía. También me ha servido para revisar algunas explicaciones, aunque luego he mirado que todo funcionara bien antes de entregarlo. Vamos, que funciona, y parte del Readme lon ha hecho chatgpt.
