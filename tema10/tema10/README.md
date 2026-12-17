@@ -1,6 +1,6 @@
 # Tarea 10 · Cafetería con patrones
 
-**Autor:** [Tu nombre y apellidos] · Desarrollo Web en Entorno Cliente (DWEC) · 2.º DAW · Curso 2026-27
+**Autor:** Giulshen Hueso Cruz · Desarrollo Web en Entorno Cliente (DWEC) · 2.º DAW · Curso 2026-27
 
 Cafetería organizada en cuatro módulos (MVC) con Factoría, Decorador, Singleton y Observador. Se prueba abriendo `index.html` con Live Server.
 
