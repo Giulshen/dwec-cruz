@@ -1,5 +1,5 @@
 /*
-  Tarea 10 · DWEC · [Tu nombre y apellidos]
+  Tarea 10 · DWEC · Giulshen Hueso Cruz
   pedido.js: el MODELO del pedido, con dos patrones:
   · SINGLETON: un solo pedido para toda la página, el que devuelve Pedido.obtener();
   · OBSERVADOR: quien quiera enterarse de los cambios se suscribe, y el pedido le avisa.
@@ -40,7 +40,7 @@ export class Pedido {
   }
 
 
-  // Ya están hechos: los cambios del pedido. Cada uno avisa al terminar
+  // Ya están hechoss los cambios del pedido. Cada uno nos avisa al terminar
   anadir(bebida) {
     this.bebidas.push(bebida);
     this.notificar();

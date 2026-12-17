@@ -1,5 +1,5 @@
 /*
-  Tarea 10 · DWEC · [Tu nombre y apellidos]
+  Tarea 10 · DWEC · Giulshen Hueso Cruz
   vista.js: la VISTA. Solo pinta: recibe el pedido y lo enseña en la página.
   Las funciones pintar… y anotar son observadores: se suscriben al pedido en app.js.
   Viene hecho, menos tu observador firmar(), al final (ejercicio 3).
@@ -75,5 +75,5 @@ export function anotar(pedido) {
 
 // Mi observador: la firma, con el número de bebidas
 export function firmar(pedido) {
-  document.querySelector("#firma").textContent = `Te atiende ${MI_NOMBRE} · ${cuantas(pedido)}`;
+  document.querySelector("#firma").textContent = `Te atiende Giulshen · ${cuantas(pedido)}`;
 }

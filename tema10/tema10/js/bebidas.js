@@ -1,6 +1,5 @@
 /*
-  Tarea 10 · DWEC · [Tu nombre y apellidos]
-  bebidas.js: la FACTORÍA y los DECORADORES (parte del modelo).
+  Tarea 10 · DWEC · Giulshen Hueso Cruz  bebidas.js: la FACTORÍA y los DECORADORES (parte del modelo).
 
   Las clases no se exportan: fuera de este módulo nadie hace new Cafe().
   Quien quiera una bebida se la pide a la fábrica, crearBebida("cafe").
@@ -41,7 +40,7 @@ class Chocolate {
 }
 
 // Mi bebida especial: 1 € más 0,10 € por cada letra de mi primer nombre
-export const MI_NOMBRE = "[Tu nombre]";
+export const MI_NOMBRE = "te matcha";
 
 class Especial {
   constructor() {

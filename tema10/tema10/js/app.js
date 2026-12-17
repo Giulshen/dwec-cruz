@@ -1,5 +1,5 @@
 /*
-  Tarea 10 · DWEC · [Tu nombre y apellidos]
+  Tarea 10 · DWEC · Giulshen Hueso Cruz
   Cafetería con patrones.
 
   app.js es el CONTROLADOR: escucha a la página y le pide cosas al modelo (el pedido).
@@ -19,7 +19,7 @@ console.log("app.js cargado como módulo");
 
 
 // ============================================================
-// El pedido único (Singleton): pida quien lo pida, siempre el mismo (viene hecho)
+// El pedido único (Singleton): pida quien lo pida, siempre el mismo 
 // ============================================================
 
 const pedido = Pedido.obtener();
@@ -36,7 +36,7 @@ pedido.suscribir(firmar);
 
 
 // ============================================================
-// Añadir una bebida: la fábrica y los decoradores (viene hecho)
+// Añadir una bebida: la fábrica y los decoradores 
 // ============================================================
 
 document.querySelector("#carta").addEventListener("submit", (e) => {
@@ -57,7 +57,7 @@ document.querySelector("#carta").addEventListener("submit", (e) => {
 
 
 // ============================================================
-// Quitar y vaciar: el controlador solo toca el modelo (viene hecho)
+// Quitar y vaciar: el controlador solo toca el modelo (
 // ============================================================
 
 // Delegación: un solo manejador para los botones × de todas las líneas
